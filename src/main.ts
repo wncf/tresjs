@@ -1,0 +1,8 @@
+import { createApp } from 'vue'
+import { extend } from '@tresjs/core'
+import './style.css'
+import App from './App.vue'
+
+const app = createApp(App)
+
+app.mount('#app')

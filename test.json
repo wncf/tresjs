@@ -1,0 +1,18 @@
+{
+    "name": "",
+    "statePosArrayList": "",
+    "requiredItems": {
+        "sfm:Reference{ResourceKey[minecraft:item / sfm:manager]=sfm:manager}": 1,
+        "cookingforblockheads:Reference{ResourceKey[minecraft:item / cookingforblockheads:sink]=cookingforblockheads:sink}": 1,
+        "mekanism:Reference{ResourceKey[minecraft:item / mekanism:ultimate_crushing_factory]=mekanism:ultimate_crushing_factory}": 60,
+        "appflux:Reference{ResourceKey[minecraft:item / appflux:flux_accessor]=appflux:flux_accessor}": 1,
+        "ironfurnaces:Reference{ResourceKey[minecraft:item / ironfurnaces:unobtainium_furnace]=ironfurnaces:unobtainium_furnace}": 1,
+        "functionalstorage:Reference{ResourceKey[minecraft:item / functionalstorage:controller_extension]=functionalstorage:controller_extension}": 1,
+        "mekanism:Reference{ResourceKey[minecraft:item / mekanism:ultimate_energy_cube]=mekanism:ultimate_energy_cube}": 1,
+        "advanced_ae:Reference{ResourceKey[minecraft:item / advanced_ae:reaction_chamber]=advanced_ae:reaction_chamber}": 80,
+        "functionalstorage:Reference{ResourceKey[minecraft:item / functionalstorage:oak_1]=functionalstorage:oak_1}": 8,
+        "extendedae:Reference{ResourceKey[minecraft:item / extendedae:wireless_connect]=extendedae:wireless_connect}": 1,
+        "sfm:Reference{ResourceKey[minecraft:item / sfm:fancy_cable]=sfm:fancy_cable}": 20,
+        "sfm:Reference{ResourceKey[minecraft:item / sfm:cable]=sfm:cable}": 146
+    }
+}
